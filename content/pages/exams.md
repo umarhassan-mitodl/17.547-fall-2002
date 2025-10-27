@@ -3,8 +3,6 @@ content_type: page
 description: This section provides the midterm exam and two quizzes from the course.
   The exam is based on information covered in readings, films, and lectures. The quizzes
   are intended to be short (15 minutes) consisting of three questions each.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Exams
 ocw_type: CourseSection
