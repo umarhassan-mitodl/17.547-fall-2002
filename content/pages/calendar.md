@@ -68,7 +68,7 @@ Reform: Unleashing The Winds Of Change
 {{< tdclose >}}{{< tdopen >}}
 
 Kornai, Janos. "What the Change of System from Socialism to Capitalism Does and Does Not Mean." *Journal of Economic Perspectives* 14, 1 (Winter 2000): 27-42.   
-[http://www.economics.harvard.edu/faculty/kornai/files/wtcosf.pdf](https://pdfs.semanticscholar.org/8a62/614739c847a9c4aa820336a7b3b4da5e22fd.pdf)
+{{% resource_link "80474005-62ed-4ebf-a0b9-5775c6e197de" "http://www.economics.harvard.edu/faculty/kornai/files/wtcosf.pdf" %}}
 
 Perkins, Dwight. "Completing China's Move to the Market." *Journal of Economic Perspectives* 8, 2 (Spring 1994): 21-46.
 
@@ -83,7 +83,7 @@ Social Upheaval And Political Change
 Calhoun, Craig. *Neither Gods nor Emperors*. Berkeley: Univ. of California Press, 1997, skim entire book.
 
 Metzger, Thomas A. "Sources of Resistance." *Journal of Democracy* 9, 1 (1998): pp. 18-26.   
-[http://muse.jhu.edu/journals/journal_of_democracy/](http://muse.jhu.edu/journals/journal_of_democracy/)
+{{% resource_link "36bd8826-0952-4568-8b8f-cd94e3031ac7" "http://muse.jhu.edu/journals/journal_of_democracy/" %}}
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 7
@@ -99,9 +99,9 @@ No readings.
 State And Market In Contemporary China
 {{< tdclose >}}{{< tdopen >}}
 
-International Finance Corporation. *China's Emerging Private Enterprises*. Washington: IFC, 2000. (available online at [www.ifc.org/publications/](http://www.ifc.org/publications/) use "search" function to find).
+International Finance Corporation. *China's Emerging Private Enterprises*. Washington: IFC, 2000. (available online at {{% resource_link "06982357-1f0d-4a74-a0d4-84a488782a4c" "www.ifc.org/publications/" %}} use "search" function to find).
 
-Tenev, Stoyan, and Chunlin Zhang. *Corporate Governance and Enterprise Reform in China: Building the Institutions of Modern Markets*. Washington: World Bank/IFC, 2002, Chap. 2. (available online at [www.ifc.org](http://www.ifc.org/))
+Tenev, Stoyan, and Chunlin Zhang. *Corporate Governance and Enterprise Reform in China: Building the Institutions of Modern Markets*. Washington: World Bank/IFC, 2002, Chap. 2. (available online at {{% resource_link "aea92da5-0cbd-471a-9a44-9407ac322724" "www.ifc.org" %}})
 
 Steinfeld, Edward S. "China: The People's Republic at 50." *The Far Eastern Economic Review* 7 (Oct. 1999). (available online through Dow Jones Interactive database)
 
@@ -116,10 +116,10 @@ Tang, Wenfang. "Political and Social Trends in the Post-Deng Urban China: Crisis
 Blecher, Marc J. "Hegemony and Workers' Politics in China." *The China Quarterly*, 170 (June 2002): 283-303.
 
 Cai, Yongshun. "The Resistance of Chinese Laid-off Workers in the Reform Period." *The China Quarterly*, no. 170 (June 2002): 327-344.   
-[http://journals.cambridge.org/action/login](http://journals.cambridge.org/action/login)
+{{% resource_link "9acc178c-a28f-4aa6-b1b6-68398da98379" "http://journals.cambridge.org/action/login" %}}
 
 Kaufman, Joan, and Anthony Saich. "Financial Reform, Poverty, and the Impact on Reproductive Health Provision: Evidence from Three Rural Townships." *Paper presented to the conference on Financial Sector Reform in China* (Sept. 2001).   
-[http://www.hks.harvard.edu/m-rcbg/Conferences/financial_sector/FinRfrmPovertyandImpactonReprodHlth.pdf](https://www.hks.harvard.edu/publications/financial-reform-poverty-and-impact-reproductive-health-provision-evidence-three-rural)
+{{% resource_link "ea6ead0f-5eda-4636-894c-656efdd54e7e" "http://www.hks.harvard.edu/m-rcbg/Conferences/financial_sector/FinRfrmPovertyandImpactonReprodHlth.pdf" %}}
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 10
@@ -127,13 +127,13 @@ Kaufman, Joan, and Anthony Saich. "Financial Reform, Poverty, and the Impact on 
 Law and Party
 {{< tdclose >}}{{< tdopen >}}
 
-Alford, William. "[The More Law, the More . . .? Measuring Legal Reform in the People's Republic of China, Center for Research on Economic Development and Policy Reform](https://kingcenter.stanford.edu/publications/more-law-more-measuring-legal-reform-peoples-republic-china)." *Stanford University*, Working Paper, no. 59, August 2000.
+Alford, William. "{{% resource_link "5ae7ff8c-a06c-45c5-aba0-bbbb662e9828" "The More Law, the More . . .? Measuring Legal Reform in the People's Republic of China, Center for Research on Economic Development and Policy Reform" %}}." *Stanford University*, Working Paper, no. 59, August 2000.
 
 Ding, X. L. "The Quasi-Criminalization of a Business Sector in China." *Crime, Law & Social Change* 35, 3 (April 2001): 177-202.   
-[http://link.springer.com/article/10.1023%2FA%3A1011294000877?LI=true](http://link.springer.com/article/10.1023%2FA%3A1011294000877?LI=true)
+{{% resource_link "837a8ee9-148c-469d-87fa-2faa57183098" "http://link.springer.com/article/10.1023%2FA%3A1011294000877?LI=true" %}}
 
 Peerenboom, Randall. "Seek Truth From Facts: An Empirical Study of Enforcement of Arbitral Awards in the PRC." 2001.   
-[http://papers.ssrn.com/sol3/papers.cfm?abstract_id=344900](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=344900)
+{{% resource_link "16a5a204-549e-4f49-b873-f78808f44cba" "http://papers.ssrn.com/sol3/papers.cfm?abstract_id=344900" %}}
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 11
@@ -153,9 +153,9 @@ Chu, Yun-han, and Jih-wen Lin. "Political Development in 20th-Century Taiwan: St
 Elite Politics And Succession
 {{< tdclose >}}{{< tdopen >}}
 
-Fewsmith, Joseph. "[Is Political Reform Ahead](http://www.hoover.org/research/political-reform-ahead-beijing-confronts-problems-facing-society-and-ccp)." *China Leadership Monitor* (Winter 2002): Issue One.
+Fewsmith, Joseph. "{{% resource_link "b446c5f4-3709-492f-bb48-40be2408effc" "Is Political Reform Ahead" %}}." *China Leadership Monitor* (Winter 2002): Issue One.
 
-Miller, H. Lyman. ["The Road to the Sixteenth Party Congress." (PDF - 30 MB)](http://www.hoover.org/sites/default/files/uploads/documents/clm1_LM.pdf) *China Leadership Monitor* (Winter 2002): Issue One. 
+Miller, H. Lyman. {{% resource_link "ce7a7b51-5451-443a-88f2-769f8c67187d" "\"The Road to the Sixteenth Party Congress.\" (PDF - 30 MB)" %}} *China Leadership Monitor* (Winter 2002): Issue One. 
 
 MacFarquhar, Roderick. "Demolition Man." *New York Review of Books* (27 March 1997).
 
@@ -168,7 +168,7 @@ Wither China?
 {{< tdclose >}}{{< tdopen >}}
 
 Yizi, Chen. "The Road from Socialism." *Journal of Democracy* 9, no. 1 (1998): 6-10.   
-[http://muse.jhu.edu/journals/journal_of_democracy/v009/9.1chen.html](http://muse.jhu.edu/journals/journal_of_democracy/v009/9.1chen.html)
+{{% resource_link "29ec6f8b-15a6-4b3f-8e9a-efe21ef78106" "http://muse.jhu.edu/journals/journal_of_democracy/v009/9.1chen.html" %}}
 
 Lardy, Nicholas R. "The Economic Future of China." *Speech to the Asia Society* (29 April 2002).
 
